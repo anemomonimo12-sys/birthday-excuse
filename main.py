@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "I did remember your birthday \u2014 at 3 a.m. I felt so proud I went "
-    "back to sleep, and woke up with all the confidence and none of the "
-    "information."
+    "I remembered your birthday at 3 a.m. \u2014 briefly. So proud of "
+    "myself, I went back to sleep and woke up with total confidence and "
+    "zero information."
 )
 
 
